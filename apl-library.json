@@ -1,20 +1,20 @@
 {
-  "name": "ida_hcli",
-  "package": "ida-hcli",
-  "version": "1.0.0",
-  "title": "مكتبة ida_hcli — مكتبة hcli للغة APL للغة APL",
-  "description": "مكتبة hcli للغة APL. كلمات عربية للغة APL تلف حزمة hcli.",
-  "entry": "ida_hcli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ida-hcli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ida_hcli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ida_hcli"
+ "name": "ida_hcli",
+ "package": "ida-hcli",
+ "version": "1.0.0",
+ "title": "مكتبة ida_hcli للغة APL",
+ "description": "مكتبة hcli للغة APL. كلمات عربية للغة APL تلف حزمة hcli.",
+ "entry": "ida_hcli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ida-hcli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ida_hcli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ida_hcli"
 }
